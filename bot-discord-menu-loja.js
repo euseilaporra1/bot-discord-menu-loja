@@ -785,7 +785,7 @@ if (process.env.PORT) {
 if (!TOKEN) {
   console.error('❌ TOKEN não encontrado!');
   console.error('   No PC: crie um arquivo .env na mesma pasta deste bot com a linha:');
-  console.error('   TOKEN_BOT=cole_seu_token_aqui');
+  console.error('   TOKEN_BOT=MTU4MDc2MjI0NjA5MzQ3NTg1Mw.Goc6us.ZRaO7J40p7aoCvyyHlltxc9RcYxcaOYFIvGToY');
   console.error('   Na hospedagem: crie a variável de ambiente TOKEN_BOT nas');
   console.error('   configurações do serviço (veja o GUIA-HOSPEDAGEM.md).');
   console.error('   O token fica em discord.com/developers/applications → seu app → Bot.');
